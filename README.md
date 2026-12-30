@@ -4142,6 +4142,7 @@ Welcome to Awesome AI Tools! Dive into my curated list of AI list, featuring top
 - [Galactica](https://galactica.org/) - A large language model for science. Can summarize academic literature, solve math problems, generate Wiki articles, write scientific code, annotate molecules and proteins, and more. [Model API](https://github.com/paperswithcode/galai).
 - [Consensus](https://consensus.app/search/) - Consensus is a search engine that uses AI to find answers in scientific research.
 - [Sourcely](https://www.sourcely.net/) - Academic Citation Finding Tool with AI
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Free, zero-auth clinical & public-health suite (v1.2.0) featuring a 12-tool Remote MCP server (`https://healthvietnam.com/mcp`), 5 installable `SKILL.md` agent skills, 60 browser-private calculators (60/60 via MCP), 52 evidence-based quizzes across 28 specialties, 134,700+ Vietnam medical & insurance facilities, and 15-language public Methodology Centers (educational reference only, Zero-PHI).
 
 ### Customer Support
 - [SiteGPT](https://sitegpt.ai/?ref=mahseema-awesome-ai-tools) - Make AI your expert customer support agent.
