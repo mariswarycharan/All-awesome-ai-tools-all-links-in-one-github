@@ -4258,6 +4258,8 @@ Welcome to Awesome AI Tools! Dive into my curated list of AI list, featuring top
 
 ## Video
 
+- [LobbyClip](https://www.lobbyclip.com/) - Turn two photos into short hotel-lobby-style AI videos; paid generation with a limited one-time trial and free layout previews.
+
 - [RunwayML](https://runwayml.com/) - Magical AI tools, realtime collaboration, precision editing, and more. Your next-generation content creation suite.
 - [Synthesia](https://www.synthesia.io/) - Create videos from plain text in minutes.
 - [Rephrase AI](https://www.rephrase.ai/) - Rephrase's technology enables hyper-personalized video creation at scale that drive engagement and business efficiencies.
