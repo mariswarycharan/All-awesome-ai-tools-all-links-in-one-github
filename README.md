@@ -2384,6 +2384,8 @@ Join 2700+ creators to reach billions of people globally
 
 77. [Opera Aria](https://blogs.opera.com/desktop/2023/05/opera-unveils-integrated-browser-ai-aria/) 👉 Aria is an AI chatbot developed by Opera, integrated directly into their web browser sidebar. It acts as a virtual assistant, providing users with various features and capabilities.
 
+78. [Seb AI](https://sebaioffical.lovable.app) 👉 Free AI chat assistant by Seb AI Inc, no sign-up needed; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, SebImage image generation, API and Seb AI Studio. All models trained by Seb AI Inc.
+
 ## 10. <a name='ResearchEducation'></a>📚 Research & Education
 
 1. [AI Alfred](https://www.theaialfred.com/) 👉 Summarize what you want in 1 single click, using AI
