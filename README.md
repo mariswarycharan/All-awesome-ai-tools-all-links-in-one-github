@@ -4259,6 +4259,7 @@ Welcome to Awesome AI Tools! Dive into my curated list of AI list, featuring top
 ## Video
 
 - [LobbyClip](https://www.lobbyclip.com/) - Turn two photos into short hotel-lobby-style AI videos; paid generation with a limited one-time trial and free layout previews.
+- [GenPlenty](https://genplenty.com/) - Turn a photo into a short clip by describing the camera or subject motion and preview the cost in credits.
 
 - [RunwayML](https://runwayml.com/) - Magical AI tools, realtime collaboration, precision editing, and more. Your next-generation content creation suite.
 - [Synthesia](https://www.synthesia.io/) - Create videos from plain text in minutes.
